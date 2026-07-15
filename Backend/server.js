@@ -8,7 +8,6 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
-// CORREGIDO: Agregar barra entre __dirname y Frontend
 app.use(express.static(__dirname));
 app.use(express.static(__dirname + '/Frontend'));
 
